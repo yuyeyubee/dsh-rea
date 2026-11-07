@@ -1,0 +1,10 @@
+# REA MCP server, inserted as a bundle row so the plugin manager can switch it.
+- insert:
+    - id: rea-mcp
+      name: "@deepseek-ai/dsh-mcp-client"
+      config:
+        serverName: rea
+        transport: stdio
+        command: /ABSOLUTE/PATH/TO/rea-agents/scripts/rea.mjs
+        args:
+          - mcp
