@@ -5,6 +5,7 @@
       config:
         serverName: rea
         transport: stdio
-        command: /ABSOLUTE/PATH/TO/rea-agents/scripts/rea.mjs
+        command: /absolute/path/to/node
         args:
+          - /absolute/path/to/rea-agents/scripts/rea.mjs
           - mcp
